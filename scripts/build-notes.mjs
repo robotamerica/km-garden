@@ -58,7 +58,8 @@ ${items}
       </ul>
     </nav>
     <p class="note">welcome to my digital garden. take a look around.</p>
-    <p class="note reset"><a href="#close" data-reset>reset layout</a></p>
+    <p class="note reset"><a href="#close" data-note>+ note</a>  <a href="#close" data-scatter>scatter</a>  <a href="#close" data-reset>tidy</a></p>
+    <p class="note reset">drag anything. click a bar to fold.</p>
     <p class="note">km. / html, css, one small script</p>`);
 }
 
