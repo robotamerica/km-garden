@@ -6,17 +6,17 @@ tags: [solarpunk, solar, low-tech, slow-web, ecology, decentralisation, sse, alm
 links: [solarsocial, soft-stack-ecology, tool-farming]
 ---
 
-a loose constellation of practices, projects, and philosophies aimed at making the internet slower, smaller, and more ecologically honest. not just green hosting or greenwashing, but a different logic entirely.
+a loose set of practices, projects and ideas for making the internet slower, smaller and more ecologically honest. it goes past green hosting to a different logic.
 
-personal anchors:
+anchors:
 
-- <a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">solar low-tech magazine</a>: solar-powered server, dithered images, design as constraint. the canonical example of solar web practice.
-- <a href="https://spalmanac.surge.sh" target="_blank" rel="noopener">solarpunk almanac</a>: my own curated list-as-object, almanac aesthetic, no tracking, json-backed static site. another plot in a small garden, not a feed.
-- <a href="https://solarprotocol.net" target="_blank" rel="noopener">solar protocol</a>: a network focused on energy and human-centred design.
+- <a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">solar low-tech magazine</a>: solar-powered server, dithered images, design as constraint. the standard example of solar web practice.
+- <a href="https://spalmanac.surge.sh" target="_blank" rel="noopener">solarpunk almanac</a>: my curated list-as-object. almanac layout, no tracking, json-backed static site. a plot, not a feed.
+- <a href="https://solarprotocol.net" target="_blank" rel="noopener">solar protocol</a>: a network built around energy and human-centred design.
 
-design as an ecological act. low-tech magazine's approach: dithered images reduce page weight and the site's background colour reflects current battery level. the interface becomes a weather report. this is a design principle worth carrying: let environmental conditions be legible in the system itself.
+design as ecological act. low-tech magazine dithers its images to cut page weight, and its background colour reflects the current battery level. the interface works as a weather report. environmental conditions should be legible in the system itself.
 
-[[soft-stack-ecology]] and the solarpunk web share ground: small, repairable, and local-first systems, tools that improve livelihoods without extracting from them, and convivial technology in ivan illich's sense.
+[[soft-stack-ecology]] and the solarpunk web share ground: small, repairable, local-first systems; tools that improve livelihoods without extracting from them; convivial technology in illich's sense.
 
 further reading: <a href="https://yunohost.org" target="_blank" rel="noopener">yunohost</a>, self-hosting for humans.
 

@@ -1,170 +1,131 @@
 <!doctype html>
-<html lang="en" data-mode="paper">
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="color-scheme" content="light" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/potato-sprout.png">
-  <title>km.projects</title>
-
-  <link rel="stylesheet" href="styles.css" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bytesized&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>km.projects</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/potato-sprout.png">
+<link rel="stylesheet" href="styles.css">
+<script src="garden.js" defer></script>
 </head>
-
 <body>
-  <a class="skip-link" href="#pane-a">skip to content</a>
+<a class="skip" href="#main">skip to content</a>
+<div class="desk">
 
-  <div class="site">
-
-    <aside class="pane nav" aria-label="site menu">
-      <header class="brand">
-        <div class="brand-mark" aria-hidden="true"></div>
-        <div class="brand-text">
-          <h1 class="brand-title">km.garden <img class="title-icon" src="assets/img/potato-sprout.png" alt="" aria-hidden="true"></h1>
-          <p class="brand-sub">notes • index • calm web</p>
-        </div>
-      </header>
-
-      <nav aria-label="sections">
-        <ul class="nav-links">
-          <li><a href="index.html">welcome</a></li>
-          <li><a href="weblog.html">weblog</a></li>
-          <li><a class="is-current" href="projects.html">projects</a></li>
-          <li><a href="rhizome/index.html">rhizome</a></li>
-          <li><a href="clutter.html">clutter</a></li>
-          <li><a href="webroll.html">webroll</a></li>
-        </ul>
-      </nav>
-
-      <section class="nav-block" aria-label="status">
-        <p class="nav-meta">welcome to my digital garden <span class="emoji-vis">🧑🏽‍🌾</span>, please take a look around.</p>
-      </section>
-
-      <footer class="nav-footer">
-        <p class="nav-meta"><span class="emoji-vis">🍄‍🟫 </span>km. | html + css only<span class="emoji-vis">🛠️</span></p>
-      </footer>
-    </aside>
-
-    <main id="pane-a" class="pane panel" aria-label="center content">
-      <header class="pane-head">
-        <h2 class="pane-title">projects</h2>
-        <p class="pane-sub">small tools + long hikes</p>
-      </header>
-
-      <div class="prose">
-        <p>a greenhouse and seed library. things i tend, things i am growing, things i have put to rest.</p>
-
-        <details>
-          <summary>living 🌿</summary>
-          <ul>
-            <li><a href="https://kmsgarden.com" target="_blank" rel="noopener">km.garden</a> <span class="note">— this site. digital garden linking all online presences.</span></li>
-            <li><a href="https://robotameri.ca" target="_blank" rel="noopener">robotameri.ca</a> <span class="note">— personal bear blog.</span></li>
-            <li><a href="https://kmrowe.info" target="_blank" rel="noopener">kmrowe.info</a> <span class="note">— living resume, html + sandbox and playground.</span></li>
-            <li><a href="https://huewave.xyz" target="_blank" rel="noopener">huewave</a> <span class="note">- colour-coded music blog. each post is a hex colour that plays a generative melody.</span></li>
-            <li><a href="https://kmrowe.me" target="_blank" rel="noopener">kmrowe.me</a> <span class="note">- personal site. poetry, poetics, mapping, digital ecology. chapbooks + notes.</span></li>
-            <li><a href="https://spalmanac.surge.sh" target="_blank" rel="noopener">solarpunk almanac</a> <span class="note">- solarpunk curated list-as-object. almanac aesthetic. json-backed filterable grid.</span></li>
-            <li><a href="https://kmnada.site" target="_blank" rel="noopener">kmnada.site</a> <span class="note">— photography and only photography.</span></li>
-            <li><a href="https://kmnada.page" target="_blank" rel="noopener">kmnada.page</a> <span class="note">— arts-based personal bear blog.</span></li>
-            <li><a href="https://anarchive.surge.sh" target="_blank" rel="noopener">anarchive</a> <span class="note">- web scaffold for anarchist archival + commons publishing.</span></li>
-            <li><a href="https://unexpected.quest" target="_blank" rel="noopener">unexpected.quest</a> <span class="note">blog re: deschooling/uncshooling.</span></li>
-            <li><a href="https://ohmyblog.bearblog.dev" target="_blank" rel="noopener">oh my blog!</a> <span class="note">blog celebrating blogs, bloggers, and blogging.</span></li>
-            <li><a href="https://squiddd.bearblog.dev" target="_blank" rel="noopener">squiddd</a> <span class="note">sea themed experimental bear blog.</span></li>
-            <li><a href="https://theoffice.bearblog.dev" target="_blank" rel="noopener">the office</a> <span class="note">forest themed experimental bear blog.</span></li>
-            <li><a href="https://github.com/robotamerica/rssprint" target="_blank" rel="noopener">rssprint</a> <span class="note">create printable booklets from rss feed</span></li>
-            <li><a href="https://github.com/robotamerica">my github 🐙🐱</a></li>
-          </ul>
-        </details>
-
-        <details>
-          <summary>incubating 🌱</summary>
-          <ul>
-            <li>skyscribe <span class="note">— retrofuturist bluesky client for poets + writers. react + vite. on hold.</span></li>
-            <li>generative poem engine <span class="note">— browser-based concrete poetry generator. markov chain + canvas layout. bpNichol-inspired.</span></li>
-            <li>strudel local <span class="note">— local live-coding music environment + cli to export patterns to huewave json.</span></li>
-          </ul>
-        </details>
-
-        <details>
-          <summary>archived 🍂</summary>
-          <ul>
-            <li>feed{disruptor} <span class="note">— random substack posts by theme via rss. superseded by simpler workflows.</span></li>
-            <li>paper pockets <span class="note">— single-page vintage library card catalogue. local only.</span></li>
-            <li>wp leaflet plugin <span class="note">— full wordpress plugin for leaflet mapping. replaced by lighter non-wp workflow.</span></li>
-          </ul>
-        </details>
-
-        <details>
-          <summary>how i keep projects small 🐝</summary>
-          <ul>
-            <li>add one feature at a time, then sit with it</li>
-            <li>prefer files over systems, text over databases</li>
-            <li>modular, always modular</li>
-            <li>wander, then map small spaces/parts ... cartography comes with exploration</li>
-            <li>if it needs a framework, question whether it needs to exist</li>
-            <li>a project that does one thing well beats one that does five things poorly</li>
-            <li>finished and small beats ambitious and abandoned</li>
-            <li>small parts add up to big pictures</li>
-            <li>tend it, don't optimize it</li>
-          </ul>
-        </details>
-
-      </div>
-    </main>
-
-    <aside class="pane panel secondary" aria-label="right content">
-      <header class="pane-head">
-        <h2 class="pane-title">context</h2>
-        <p class="pane-sub">currently • inventory • links</p>
-      </header>
-
-      <div class="prose">
-        <details>
-          <summary>now</summary>
-          <p>relaxing</p>
-          <p class="small">ready for anything</p>
-        </details>
-
-      <div class="prose">
-        <details open>
-          <summary>inventory</summary>
-          <p class="note">8 living · 4 incubating · 3 archived</p>
-        </details>
-
-        <details>
-          <summary>paths + roots</summary>
-          <h3>stuff on the web</h3>
-          <ul>
-            <li><a href="https://kmrowe.info" target="_blank" rel="noopener">resume 📋</a></li>            
-            <li><a href="https://kmrowe.me" target="_blank" rel="noopener">poetry ✍🏽📚</a></li>
-            <li><a href="https://kmnada.site" target="_blank" rel="noopener">photography 📸</a></li>
-            <li><a href="https://404commons.com" target="_blank" rel="noopener">commons grove 🌳</a></li>
-            <li><a href="https://anarchive.surge.sh" target="_blank" rel="noopener">anarchive 🏴</a></li>
-            <li><a href="https://spalmanac.surge.sh" target="_blank" rel="noopener">spalmanac 🌞</a></li>
-            <li><a href="https://huewave.xyz" target="_blank" rel="noopener">huewave 🌈</a></li>
-            <li><a href="https://github.com/robotamerica">github 🐙🐱</a></li>
-          </ul>
-          <h3>ʕ•ᴥ•ʔ bear</h3>
-          <ul>
-            <li><a href="https://squiddd.bearblog.dev" target="_blank" rel="noopener">squiddd 🦑</a></li>
-            <li><a href="https://ohmyblog.bearblog.dev" target="_blank" rel="noopener">oh my blog! 💾</a></li>
-            <li><a href="https://robotameri.ca" target="_blank" rel="noopener">robotameri.ca 🤖📓</a></li>
-            <li><a href="https://kmnada.page" target="_blank" rel="noopener">km.nada 📷+🖼️</a></li>
-            <li><a href="https://unexpected.quest" target="_blank" rel="noopener">unexpected.quest 🎒</a></li>
-          </ul>
-          <h3>social</h3>
-          <ul>
-            <li><a href="https://special.fish/leaf" target="_blank" rel="noopener">special.fish/leaf 🐟</a></li>
-            <li><a href="https://www.are.na/robotamerica/" target="_blank" rel="noopener">arena ✶✶</a></li>
-          </ul>
-        </details>
-      </div>
-    </aside>
-
+<div class="col">
+<details class="box" open>
+  <summary class="bar"><span class="t">km.garden</span><span class="fill"></span></summary>
+  <div class="body">
+    <pre class="sprout" aria-hidden="true">  \ | /
+   \|/
+ ___|___</pre>
+    <p class="note">notes / index / slow web</p>
+    <nav aria-label="sections">
+      <ul class="nav">
+        <li><a href="index.html">welcome</a></li>
+        <li><a href="weblog.html">weblog</a></li>
+        <li><a href="projects.html" aria-current="page">projects</a></li>
+        <li><a href="rhizome/index.html">rhizome</a></li>
+        <li><a href="clutter.html">clutter</a></li>
+        <li><a href="webroll.html">webroll</a></li>
+      </ul>
+    </nav>
+    <p class="note">welcome to my digital garden. take a look around.</p>
+    <p class="note reset"><a href="#close" data-reset>reset layout</a></p>
+    <p class="note">km. / html, css, one small script</p>
   </div>
+</details>
+</div>
+
+<main class="col" id="main">
+<details class="box" open>
+  <summary class="bar"><span class="t">projects</span><span class="fill"></span></summary>
+  <div class="body">
+<p>a greenhouse and seed library. things i tend, things i am growing, things i have put to rest.</p>
+  </div>
+</details>
+
+<details class="box" open>
+  <summary class="bar"><span class="t">living</span><span class="fill"></span></summary>
+  <div class="body">
+<ul>
+  <li><a href="https://kmsgarden.com" target="_blank" rel="noopener">km.garden</a> <span class="note">// this site. digital garden linking all online presences.</span></li>
+  <li><a href="https://robotameri.ca" target="_blank" rel="noopener">robotameri.ca</a> <span class="note">// personal bear blog.</span></li>
+  <li><a href="https://kmrowe.info" target="_blank" rel="noopener">kmrowe.info</a> <span class="note">// living resume. html, sandbox, playground.</span></li>
+  <li><a href="https://huewave.xyz" target="_blank" rel="noopener">huewave</a> <span class="note">// colour-coded music blog. each post is a hex colour that plays a generative melody.</span></li>
+  <li><a href="https://kmrowe.me" target="_blank" rel="noopener">kmrowe.me</a> <span class="note">// personal site. poetry, poetics, mapping, digital ecology. chapbooks and notes.</span></li>
+  <li><a href="https://spalmanac.surge.sh" target="_blank" rel="noopener">solarpunk almanac</a> <span class="note">// curated list as object. almanac layout. json-backed filterable grid.</span></li>
+  <li><a href="https://kmnada.site" target="_blank" rel="noopener">kmnada.site</a> <span class="note">// photography only.</span></li>
+  <li><a href="https://kmnada.page" target="_blank" rel="noopener">kmnada.page</a> <span class="note">// arts-based personal bear blog.</span></li>
+  <li><a href="https://anarchive.surge.sh" target="_blank" rel="noopener">anarchive</a> <span class="note">// web scaffold for anarchist archival and commons publishing.</span></li>
+  <li><a href="https://unexpected.quest" target="_blank" rel="noopener">unexpected.quest</a> <span class="note">// blog on deschooling and unschooling.</span></li>
+  <li><a href="https://ohmyblog.bearblog.dev" target="_blank" rel="noopener">oh my blog!</a> <span class="note">// blog celebrating blogs, bloggers and blogging.</span></li>
+  <li><a href="https://squiddd.bearblog.dev" target="_blank" rel="noopener">squiddd</a> <span class="note">// sea-themed experimental bear blog.</span></li>
+  <li><a href="https://theoffice.bearblog.dev" target="_blank" rel="noopener">the office</a> <span class="note">// forest-themed experimental bear blog. dormant.</span></li>
+  <li><a href="https://github.com/robotamerica/rssprint" target="_blank" rel="noopener">rssprint</a> <span class="note">// printable booklets from rss feeds.</span></li>
+</ul>
+<p class="note">also: <a href="https://github.com/robotamerica" target="_blank" rel="noopener">github</a></p>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">incubating</span><span class="fill"></span></summary>
+  <div class="body">
+<ul>
+  <li>skyscribe <span class="note">// retrofuturist bluesky client for poets and writers. react + vite. on hold.</span></li>
+  <li>generative poem engine <span class="note">// browser-based concrete poetry generator. markov chain, canvas layout. bpnichol-inspired.</span></li>
+  <li>strudel local <span class="note">// local live-coding music environment. cli exports patterns to huewave json.</span></li>
+</ul>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">archived</span><span class="fill"></span></summary>
+  <div class="body">
+<ul>
+  <li>feed{disruptor} <span class="note">// random substack posts by theme via rss. superseded by simpler workflows.</span></li>
+  <li>paper pockets <span class="note">// single-page vintage library card catalogue. local only.</span></li>
+  <li>wp leaflet plugin <span class="note">// full wordpress plugin for leaflet mapping. replaced by a lighter non-wp workflow.</span></li>
+</ul>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">how i keep projects small</span><span class="fill"></span></summary>
+  <div class="body">
+<ul>
+  <li>add one feature at a time. sit with it.</li>
+  <li>files over systems. text over databases.</li>
+  <li>modular, always.</li>
+  <li>wander first, then map small parts. cartography follows exploration.</li>
+  <li>if it needs a framework, ask whether it needs to exist.</li>
+  <li>one thing done well beats five done poorly.</li>
+  <li>finished and small beats ambitious and abandoned.</li>
+  <li>small parts add up to big pictures.</li>
+  <li>tend it. don't optimize it.</li>
+</ul>
+  </div>
+</details>
+</main>
+
+<aside class="col" aria-label="context">
+<details class="box" open>
+  <summary class="bar"><span class="t">now</span><span class="fill"></span></summary>
+  <div class="body">
+<p>relaxing</p>
+<p class="note">ready for anything</p>
+  </div>
+</details>
+
+<details class="box" open>
+  <summary class="bar"><span class="t">inventory</span><span class="fill"></span></summary>
+  <div class="body">
+<p>14 living<br>3 incubating<br>3 archived</p>
+  </div>
+</details>
+</aside>
+
+</div>
+
 </body>
 </html>

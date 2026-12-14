@@ -6,8 +6,8 @@ tags: [tools, sse, ecology]
 links: [soft-stack-ecology, carrier-bag, mycorrhizal]
 ---
 
-an archival publishing scaffold. a d3 force graph with breathing svg nodes and a solarpunk aesthetic. the commons as an active, living structure rather than a static deposit.
+an archival publishing scaffold. d3 force graph, breathing svg nodes, solarpunk styling. the commons as a live structure instead of a static deposit.
 
-the name holds a tension worth keeping: anarchy, no fixed hierarchy and no canonical entry point, and archive, preservation, accumulation, and care. the anarchive is neither the library nor the feed; it is the rhizome.
+the name holds two terms: anarchy (no fixed hierarchy, no canonical entry point) and archive (preservation, accumulation, care). the anarchive is neither a library nor a feed. it works like a rhizome.
 
 live at <a href="https://anarchive.surge.sh" target="_blank" rel="noopener">anarchive.surge.sh</a>

@@ -6,10 +6,10 @@ tags: [philosophy, lineage, aesthetics]
 links: [rhizome-note, zettelmind, carrier-bag]
 ---
 
-american modernist writer and poet. her concept of the continuous present, a compositional method in which no moment is hierarchically prior to another, everything equally alive and present on the page, is foundational to how i think about [[rhizome-note]] and [[zettelmind]].
+american modernist writer and poet. her continuous present is a compositional method where no moment ranks above another and everything on the page is equally present. i use it to think about [[rhizome-note]] and [[zettelmind]].
 
-the zettelkasten is a continuous present: notes do not age into irrelevance, they do not accumulate into an argument. they remain available, lateral, without conclusion. [[rhizome-note]] has no beginning and no end, only entry points.
+a zettelkasten is a continuous present. notes do not age out or build into an argument. they stay available, lateral, without conclusion. [[rhizome-note]] has no beginning or end, only entry points.
 
-her radical hospitality, the salon as a commons, the table as a space where ideas arrive from anywhere and no single voice owns the room, connects to [[carrier-bag]] poetics: hold things, don't resolve them.
+her salon worked as a commons: a table where ideas arrive from anywhere and no one voice owns the room. this connects to [[carrier-bag]] poetics. hold things, do not resolve them.
 
-<a href="https://www.poetryfoundation.org/poets/gertrude-stein" target="_blank" rel="noopener">gertrude stein — poetry foundation</a>
+<a href="https://www.poetryfoundation.org/poets/gertrude-stein" target="_blank" rel="noopener">gertrude stein, poetry foundation</a>

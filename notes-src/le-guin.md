@@ -6,10 +6,10 @@ tags: [philosophy, lineage]
 links: [carrier-bag, soft-stack-ecology, 404-commons]
 ---
 
-novelist, essayist, and one of the most politically honest writers of the twentieth century. her anarchist utopias, particularly the dispossessed, are models for how commons-based, non-hierarchical communities might actually function: not as perfect systems but as ongoing, imperfect negotiations.
+novelist and essayist, one of the more politically honest writers of the twentieth century. her anarchist fiction, especially the dispossessed, models how a commons-based, non-hierarchical community might function: as an ongoing, imperfect negotiation, not a perfect system.
 
-[[carrier-bag]] poetics comes directly from her 1986 essay the carrier bag theory of fiction, which argues that the bag, gathering and holding, is a more honest model of human technology than the spear, heroic and extractive.
+[[carrier-bag]] poetics comes from her 1986 essay the carrier bag theory of fiction. it argues that the bag (gathering, holding) is a more accurate model of human technology than the spear (hunting, extraction).
 
-[[404-commons]] is a small architectural expression of her political imagination: no algorithm, no hierarchy, no feed. a grove of html pages linked by care.
+[[404-commons]] borrows her political imagination at small scale: no algorithm, no hierarchy, no feed. html pages linked by hand.
 
 <a href="https://www.ursulakleguin.com" target="_blank" rel="noopener">ursulakleguin.com</a>

@@ -3,11 +3,11 @@ id: succession-ecology
 title: succession ecology
 date: 2026-03-18
 tags: [ecology, philosophy, sse]
-links: [zenops, soft-stack-ecology, ecotonal-practice]
+links: [zenops, soft-stack-ecology, ecotonal-practice, adaptive-cycle]
 ---
 
-ecosystems move through stages: pioneer, fast-growing, opportunistic, and with high disturbance tolerance, then intermediate, then climax community, which is stable, complex, self-sustaining, and slow to change.
+ecosystems move through stages. pioneer species are fast-growing, opportunistic and tolerate disturbance. then an intermediate stage. then a climax community: stable, complex, self-sustaining and slow to change.
 
-i use [[zenops]] to tend my systems toward stable climax states rather than perpetual pioneer-phase churn. most tech culture is stuck in pioneer mode by design, always clearing ground and never letting the forest mature.
+i use [[zenops]] to tend my systems toward climax states instead of permanent pioneer churn. most tech culture stays in pioneer mode by design, always clearing ground and never letting the forest mature.
 
-the goal is a climax system: self-sustaining, legible, low-maintenance, and boring.
+the goal is a climax system: self-sustaining, legible, low-maintenance and boring. the limit of this model is covered in [[adaptive-cycle]].

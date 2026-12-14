@@ -6,10 +6,10 @@ tags: [philosophy, lineage, tools]
 links: [sufficiency, conviviality, soft-stack-ecology, illich]
 ---
 
-economist and author of small is beautiful (1973). argued for intermediate and appropriate technology: human-scale systems, tools scaled to the human body and the local community, not to corporate ambition or abstract efficiency.
+economist, author of small is beautiful (1973). argued for intermediate and appropriate technology: human-scale systems and tools scaled to the human body and the local community, not to corporate ambition or abstract efficiency.
 
-small is not a size but a relationship. schumacher's question: what is the appropriate scale for this tool, this context? not: how do i scale this to reach everyone? the second question produces platforms. the first produces tools i can actually use and maintain alone.
+small is a relationship, not a size. his question is what scale fits this tool in this context. the other question, how to scale to reach everyone, produces platforms. his question produces tools i can use and maintain alone.
 
-close intellectual neighbour to [[illich]]. both writing in 1973, both asking whether the tools of industrial society were actually serving the people who used them. [[sufficiency]] is the direct inheritance.
+close neighbour of [[illich]]. both wrote in 1973, both asked whether industrial tools served the people using them. [[sufficiency]] comes directly from this.
 
 <a href="https://www.schumacher.org.uk" target="_blank" rel="noopener">schumacher college</a>

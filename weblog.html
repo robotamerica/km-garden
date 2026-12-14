@@ -1,174 +1,149 @@
 <!doctype html>
-<html lang="en" data-mode="paper">
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="color-scheme" content="light" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/potato-sprout.png">
-  <title>km.weblog</title>
-
-  <link rel="stylesheet" href="styles.css" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bytesized&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>km.weblog</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/potato-sprout.png">
+<link rel="stylesheet" href="styles.css">
+<script src="garden.js" defer></script>
 </head>
-
 <body>
-  <a class="skip-link" href="#pane-a">skip to content</a>
+<a class="skip" href="#main">skip to content</a>
+<div class="desk">
 
-  <div class="site">
-
-    <aside class="pane nav" aria-label="site menu">
-      <header class="brand">
-        <div class="brand-mark" aria-hidden="true"></div>
-        <div class="brand-text">
-          <h1 class="brand-title">km.garden <img class="title-icon" src="assets/img/potato-sprout.png" alt="" aria-hidden="true"></h1>
-          <p class="brand-sub">notes • index • calm web</p>
-        </div>
-      </header>
-
-      <nav aria-label="sections">
-        <ul class="nav-links">
-          <li><a href="index.html">welcome</a></li>
-          <li><a class="is-current" href="weblog.html">weblog</a></li>
-          <li><a href="projects.html">projects</a></li>
-          <li><a href="rhizome/index.html">rhizome</a></li>
-          <li><a href="clutter.html">clutter</a></li>
-          <li><a href="webroll.html">webroll</a></li>
-        </ul>
-      </nav>
-
-      <section class="nav-block" aria-label="status">
-        <p class="nav-meta">welcome to my digital garden <span class="emoji-vis">🧑🏽‍🌾</span>, please take a look around.</p>
-      </section>
-
-      <footer class="nav-footer">
-        <p class="nav-meta"><span class="emoji-vis">🍄‍🟫 </span>km. | html + css only<span class="emoji-vis">🛠️</span></p>
-      </footer>
-    </aside>
-
-    <main id="pane-a" class="pane panel" aria-label="center content">
-      <header class="pane-head">
-        <h2 class="pane-title">weblog</h2>
-        <p class="pane-sub">journaling • thoughts</p>
-      </header>
-    
-      <details class="weblog-entry">
-        <summary class="entry-summary">
-          <span class="entry-date">2026-03-05</span>
-          <span class="entry-title">hello, garden folk</span>
-        </summary>
-        <div class="entry-body prose">
-          <p>hi hello! welcome to km.garden: my little addition to the slow web. this is my digital garden. it's not really a portfolio (though it is), not a feed, and not a dashboard. it is something more like a yard that's always a bit overgrown with weeds, volunteer plants, and paths that wander off into the forest. i like it that way.</p>
-    
-          <p>i've been scattered across the web for a while, none of it really connected except via ideas and links. at home i have a fairly nuculear life with a partner, a dog named tennessee williams, a cat named totoro, and bees and a real garden to tend to. km.garden is an attempt to bridge my real and digital life, and to grow out a taproot where everything connects via rhizomes. this garden is my gravitational centre. an almost complete ecology of me.</p>
-    
-          <p>what to expect here:</p>
-          <ul>
-            <li>slow posts. one or two a week, maybe less.</li>
-            <li>notes on tools i'm building and tending to including bash scripts, leaflet maps, cli workflows, small web things.</li>
-            <li>thinking out loud about philosophy and <span class="highlight">soft stack ecologies</span>: systems as living things, tools as care, infrastructure as something you tend rather than optimize.</li>
-            <li>updates on projects: huewave, robotameri.ca, the anarchive, the solarpunk almanac, whatever is sprouting at the time.</li>
-            <li>the occasional poem or collage, likely living over in <a href="clutter.html">clutter</a>.</li>
-          </ul>
-    
-          <p>the site is pure html + css. no javascript, no analytics, no tracking. three panes, flat borders, on an olive background. assets on cloudflare r2. it is as boring and observable as i can make it, which is, honestly, the whole point.</p>
-    
-          <p>this garden runs on <span class="highlight">soft stack ecology and zenops</span> principles as well as what i call <span class="highlight">soft circuit</span> ethics: simple, repairable, human-scale systems built with care rather than ambition. the guiding rule: <span class="highlight">tend the system, don't optimize it.</span></p>
-    
-          <p>i am glad you found my garden. keep looking around 🪴</p>
-    
-          <p>— km. 🍄‍🟫</p>
-        </div>
-      </details>
-      <details class="weblog-entry">
-        <summary class="entry-summary">
-          <span class="entry-date">2026-03-10</span>
-          <span class="entry-title">rhizome: a zettelkasten in the garden</span>
-        </summary>
-        <div class="entry-body prose">
-          <p>cut and propagated my local zettelkasten into the public garden. it is not a migration, and more like a convergence.</p>
-      
-          <p>the notes were already accumulating in neovim under a profile i call <span class="highlight">zettlemind</span> (a personalised fork of <a href="https://neovimcraft.com/plugin/y3owk1n/dotmd.nvim/" target="_blank">dotmd.nvim</a>): a note system accross neovim profiles including marksman lsp, fuzzy tag search, with a small rainbow dashboard. what changed is that my notes can now part of the garden's logic rather than a separate silo. the project is called <span class="highlight">rhizome</span>.</p>
-      
-          <p>this is roughly how it should work: the garden as index, the zettels as substrate. links point outward when there's something worth pointing at. these notes compose and make up my mental compost.</p>
-      
-          <p>rhizome runs in neovim across three machines — mac, arch box, and phone via termux, all synced through git. one repo, many roots. the same notes, wherever i'm sitting.</p>
-      
-          <p>the public-facing part is small by design. a few named clusters. nothing that demands to be read in order. if a thread matures enough it'll surface here, in the garden, as a post or a page.</p>
-      
-          <p>the garden grows slower than the notes. that's fine. that's the point. the notes are below the ground, rhizomatically spreading.</p>
-      
-          <p>— km. 🍄‍🟫</p>
-        </div>
-      </details>
-      <details class="weblog-entry">
-        <summary class="entry-summary">
-          <span class="entry-date">2026-04-02</span>
-          <span class="entry-title">finding my footing</span>
-        </summary>
-        <div class="entry-body prose">
-          <p>i believe i will try to update this webblog every month or two. it should be slow and intentional. i want it to evolve slowly over time and reflect who i am, how i am growing, and where i am at.</p>
-      
-          <p>it should be a personal weblog, and one of accountability.</p>
-      
-          <p>as an update: i recently moved from xalapa to oaxaca. the new place is rural (though close to the city), and hosts a wonderful little garden.</p>
-      
-          <p>as it is rural, there is no chance for internet except via satelite. due to work, we had to go with starlink. i don't want to line musk's pockets with anymore money, but we had little choice.</p>
-      
-          <p>next week we will get our compost set up 🧑🏽‍🌾 and then my partner will get the bee boxes ready 🐝. exciting times!</p>
-            
-          <p>— km. 🍄‍🟫</p>
-        </div>
-      </details>
-          <details class="weblog-entry">
-        <summary class="entry-summary">
-          <span class="entry-date">2026-07-27</span>
-          <span class="entry-title">offline a little more</span>
-        </summary>
-        <div class="entry-body prose">
-          <p>i have been investing more time in my real garden than my digital garden. it has taken much longer to settle into our new home than previously expected, but maybe that should be expected jaja. i organised the printshop last week, and this week i will try to build everything out except the dust screen. the shop is in a lean-to type structure and i need to create a solution to prevent dust from entering (or at least limit the amount that can). for now i need to cover everything carefully when not in use, which is a fine temporary solution but will be fixed in the future.</p>
-      
-          <p>next month, i have made it a goal not to buy or purchase alcohol. we are starting to make mead and i am excited for it to finish. but after a lot of festivities in july, i need to better manage spending on non-essentials.</p>
-      
-          <p>will be working a little on my digital ecosystem, but i can already tell you this will be a chill year on the interwebs for me and i can't complain none about it.</p>
-            
-          <p>— km. 🍄‍🟫</p>
-        </div>
-      </details>
-    </main>
-
-    <aside class="pane panel secondary" aria-label="right content">
-      <header class="pane-head">
-        <h2 class="pane-title">context</h2>
-        <p class="pane-sub">status • now • reading</p>
-      </header>
-    
-      <div class="status-bar">
-        <span>current status: content</span>
-        <span class="status-emoji">😌</span>
-      </div>
-    
-  <div class="prose">
-        <details open>
-          <summary>now</summary>
-          <p>relaxing</p>
-          <p class="small">ready for anything</p>
-        </details>
-    
-        <details>
-          <summary>bookstack 📚</summary>
-          <ul>
-            <li>fuera de trabajo — esteban valdés</li>
-            <li>aka bpNichol — frank davey</li>
-            <li>the book of tasks — christopher spranger</li>
-          </ul>
-        </details>
-      </div>
-    </aside>
+<div class="col">
+<details class="box" open>
+  <summary class="bar"><span class="t">km.garden</span><span class="fill"></span></summary>
+  <div class="body">
+    <pre class="sprout" aria-hidden="true">  \ | /
+   \|/
+ ___|___</pre>
+    <p class="note">notes / index / slow web</p>
+    <nav aria-label="sections">
+      <ul class="nav">
+        <li><a href="index.html">welcome</a></li>
+        <li><a href="weblog.html" aria-current="page">weblog</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="rhizome/index.html">rhizome</a></li>
+        <li><a href="clutter.html">clutter</a></li>
+        <li><a href="webroll.html">webroll</a></li>
+      </ul>
+    </nav>
+    <p class="note">welcome to my digital garden. take a look around.</p>
+    <p class="note reset"><a href="#close" data-reset>reset layout</a></p>
+    <p class="note">km. / html, css, one small script</p>
   </div>
+</details>
+</div>
+
+<main class="col" id="main">
+<details class="box" open>
+  <summary class="bar"><span class="t">weblog</span><span class="fill"></span></summary>
+  <div class="body">
+<p>journaling, thoughts. slow and intentional. newest entry first.</p>
+  </div>
+</details>
+
+<details class="box" open>
+  <summary class="bar"><span class="t"><time datetime="2026-07-27">2026-07-27</time> offline a little more</span><span class="fill"></span></summary>
+  <div class="body">
+<p>i have been investing more time in my real garden than my digital garden. it has taken much longer to settle into our new home than expected, but maybe that should be expected jaja. i organised the printshop last week and this week i will try to build everything out except the dust screen. the shop is in a lean-to structure and i need a way to keep dust out, or at least limit it. for now i cover everything carefully when not in use. fine as a temporary fix.</p>
+
+<p>next month i have made it a goal not to buy alcohol. we are starting to make mead and i am looking forward to it finishing. after a lot of festivities in july i need to manage spending on non-essentials.</p>
+
+<p>i will work a little on my digital ecosystem, but i can already tell this will be a chill year on the interwebs for me and i cannot complain.</p>
+
+<p>km.</p>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t"><time datetime="2026-04-02">2026-04-02</time> finding my footing</span><span class="fill"></span></summary>
+  <div class="body">
+<p>i will try to update this weblog every month or two. it should be slow and intentional. i want it to evolve over time and reflect who i am, how i am growing and where i am at.</p>
+
+<p>it should be a personal weblog, and one of accountability.</p>
+
+<p>update: i recently moved from xalapa to oaxaca. the new place is rural, though close to the city, and has a wonderful little garden.</p>
+
+<p>being rural, there is no internet except via satellite. because of work we had to go with starlink. i don't want to line musk's pockets with any more money, but we had little choice.</p>
+
+<p>next week we will get our compost set up and then my partner will get the bee boxes ready. exciting times.</p>
+
+<p>km.</p>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t"><time datetime="2026-03-10">2026-03-10</time> rhizome: a zettelkasten in the garden</span><span class="fill"></span></summary>
+  <div class="body">
+<p>cut and propagated my local zettelkasten into the public garden. it is not a migration. it is closer to a convergence.</p>
+
+<p>the notes were already accumulating in neovim under a profile i call <span class="highlight">zettelmind</span>, a personalised fork of <a href="https://neovimcraft.com/plugin/y3owk1n/dotmd.nvim/" target="_blank" rel="noopener">dotmd.nvim</a>. it is a note system across neovim profiles with marksman lsp, fuzzy tag search and a small rainbow dashboard. what changed is that the notes can now be part of the garden's logic instead of a separate silo. the project is called <span class="highlight">rhizome</span>.</p>
+
+<p>roughly how it should work: the garden as index, the zettels as substrate. links point outward when there is something worth pointing at. these notes make up my mental compost.</p>
+
+<p>rhizome runs in neovim across three machines: mac, arch box and phone (termux), all synced through git. one repo, many roots. the same notes wherever i am sitting.</p>
+
+<p>the public part is small by design. a few named clusters. nothing that needs to be read in order. if a thread matures enough it will surface here as a post or a page.</p>
+
+<p>the garden grows slower than the notes. that is fine. the notes are below ground, spreading rhizomatically.</p>
+
+<p>km.</p>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t"><time datetime="2026-03-05">2026-03-05</time> hello, garden folk</span><span class="fill"></span></summary>
+  <div class="body">
+<p>hi hello. welcome to km.garden, my little addition to the slow web. this is my digital garden. it is not really a portfolio (though it is), not a feed, and not a dashboard. it is more like a yard that is always a bit overgrown with weeds, volunteer plants and paths that wander off into the forest. i like it that way.</p>
+
+<p>i have been scattered across the web for a while, none of it connected except by ideas and links. at home i have a fairly nuclear life with a partner, a dog named tennessee williams, a cat named totoro, and bees and a real garden to tend. km.garden is an attempt to bridge my real and digital life, and to grow a taproot where everything connects by rhizome. this garden is my gravitational centre. an almost complete ecology of me.</p>
+
+<p>what to expect here:</p>
+<ul>
+  <li>slow posts. one or two a week, maybe fewer.</li>
+  <li>notes on tools i am building and tending: bash scripts, leaflet maps, cli workflows, small web things.</li>
+  <li>thinking out loud about philosophy and <span class="highlight">soft stack ecologies</span>: systems as living things, tools as care, infrastructure as something you tend instead of optimize.</li>
+  <li>updates on projects: huewave, robotameri.ca, the anarchive, the solarpunk almanac, whatever is sprouting.</li>
+  <li>the occasional poem or collage, likely in <a href="clutter.html">clutter</a>.</li>
+</ul>
+
+<p>the site is html and css, plus one small script that lets you move the boxes around. no analytics, no tracking. flat borders on an olive background. assets on cloudflare r2. it is as boring and observable as i can make it, which is the whole point.</p>
+
+<p>this garden runs on <span class="highlight">soft stack ecology and zenops</span> principles, and on what i call <span class="highlight">soft circuit</span> ethics: simple, repairable, human-scale systems built with care instead of ambition. the guiding rule: <span class="highlight">tend the system, don't optimize it.</span></p>
+
+<p>i am glad you found my garden. keep looking around.</p>
+
+<p>km.</p>
+  </div>
+</details>
+</main>
+
+<aside class="col" aria-label="context">
+<details class="box" open>
+  <summary class="bar"><span class="t">now</span><span class="fill"></span></summary>
+  <div class="body">
+<p>relaxing</p>
+<p class="note">ready for anything</p>
+<p class="note">status: content</p>
+  </div>
+</details>
+
+<details class="box" open>
+  <summary class="bar"><span class="t">bookstack</span><span class="fill"></span></summary>
+  <div class="body">
+<ul>
+  <li>fuera de trabajo (esteban valdés)</li>
+  <li>aka bpNichol (frank davey)</li>
+  <li>the book of tasks (christopher spranger)</li>
+</ul>
+  </div>
+</details>
+</aside>
+
+</div>
+
 </body>
 </html>

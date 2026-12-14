@@ -6,10 +6,8 @@ tags: [sse, philosophy, aesthetics, tools]
 links: [soft-stack-ecology, soft-circuits, conviviality]
 ---
 
-the aesthetic and ethical expression of [[soft-stack-ecology]]. low fidelity as a feature. slowness as care. the handmade as political act.
+the aesthetic and ethical side of [[soft-stack-ecology]]. low fidelity as a feature. slowness as care. handmaking as a political act.
 
-{s}low-tech resists the compulsion to upgrade. it favours tools that age well over tools that scale. a mimeograph over a cloud service, a shell script over a saas subscription.
+{s}low-tech resists the pressure to upgrade. it prefers tools that age well over tools that scale. a mimeograph over a cloud service. a shell script over a saas subscription.
 
-{s}lofi is not nostalgia. it is a posture: make things that are slow, quiet, tactile, and durable. lo-fi as a deliberate choice about what kind of making matters and to whom.
-
-{s}lofi is what it sounds like when a system breathes.
+{s}lofi is a posture, not nostalgia: make things that are slow, quiet, tactile and durable. a deliberate choice about what kind of making matters and to whom.

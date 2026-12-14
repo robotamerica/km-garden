@@ -6,8 +6,8 @@ tags: [philosophy, sse, tools]
 links: [zenops, tool-farming, conviviality, illich]
 ---
 
-the ethical sharpening of minimalism. i don't ask is this minimal? i ask is this enough for the actual human using it, which is often just me.
+the ethical form of minimalism. i do not ask whether something is minimal. i ask whether it is enough for the person using it, who is often just me.
 
-enough is context-dependent. a zsh script is sufficient for [[rssprint]]'s job. it would not be sufficient for a multi-user collaborative publishing platform. sufficiency requires knowing the user, the job, and the conditions.
+enough depends on context. a zsh script is sufficient for [[rssprint]]. it would not be sufficient for a multi-user publishing platform. sufficiency requires knowing the user, the job and the conditions.
 
-sufficiency as refusal. the feature that could be added but won't be, the dependency that could be pulled in but isn't, and the scale that could be pursued but isn't. this refusal is active and not passive; it requires a clear sense of what the thing is for.
+sufficiency is also refusal: the feature i could add and won't, the dependency i could pull in and don't, the scale i could chase and don't. the refusal is active. it needs a clear sense of what the thing is for.

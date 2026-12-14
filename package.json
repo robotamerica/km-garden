@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "node scripts/build-notes.mjs",
-    "publish": "git pull --rebase --autostash && node scripts/build-notes.mjs && git add rhizome/ notes-src/ && git commit -m '🌿 rhizome update' && git push"
+    "publish": "bash scripts/sync.sh",
+    "sync": "bash scripts/sync.sh"
   },
   "repository": {
     "type": "git",

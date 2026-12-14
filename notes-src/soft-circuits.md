@@ -3,13 +3,13 @@ id: soft-circuits
 title: soft circuits
 date: 2026-03-18
 tags: [sse, philosophy, tools, aesthetics]
-links: [soft-stack-ecology, slofi-slowtech, conviviality]
+links: [soft-stack-ecology, slofi-slowtech, conviviality, repair]
 ---
 
-the craft dimension of [[soft-stack-ecology]]: simple, repairable, regenerative systems. the single-file html page, the shell script with no dependencies, the mimeograph drum, the letterpress block.
+the craft side of [[soft-stack-ecology]]: simple, repairable, regenerative systems. the single-file html page. the shell script with no dependencies. the mimeograph drum. the letterpress block.
 
-i insist that the means of production should be legible to me. a tool i cannot open is a tool that owns me.
+i require the means of production to be legible to me. a tool i cannot open owns me.
 
-soft circuits break gracefully, can be fixed with what's on hand, and don't require their author to maintain them forever. they are legible to others and don't depend on a platform surviving.
+soft circuits fail gently, can be fixed with what is on hand, and do not need their author to maintain them forever. others can read them. they do not depend on a platform surviving.
 
-the opposite of a clever system.
+the opposite of a clever system. see also [[repair]].

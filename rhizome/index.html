@@ -1,790 +1,483 @@
 <!doctype html>
-<html lang="en" data-mode="paper">
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="color-scheme" content="light" />
-  <title>rhizome — km.garden</title>
-  <link rel="icon" href="../assets/img/potato-sprout.png" type="image/png" />
-  <link rel="stylesheet" href="../styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bytesized&display=swap" rel="stylesheet">
-  </head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>rhizome | km.garden</title>
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/potato-sprout.png">
+<link rel="stylesheet" href="../styles.css">
+<script src="../garden.js" defer></script>
+</head>
 <body>
-  <a class="skip-link" href="#pane-a">skip to content</a>
-  <div class="site">
-    <aside class="pane nav" aria-label="site menu">
-  <header class="brand">
-    <div class="brand-mark" aria-hidden="true"></div>
-    <div class="brand-text">
-      <h1 class="brand-title">km.garden <img class="title-icon" src="../assets/img/potato-sprout.png" alt="" aria-hidden="true"></h1>
-      <p class="brand-sub">notes • index • calm web</p>
-    </div>
-  </header>
-  <nav aria-label="sections">
-    <ul class="nav-links">
-    <li><a  href="../index.html">welcome</a></li>
-    <li><a  href="../weblog.html">weblog</a></li>
-    <li><a  href="../projects.html">projects</a></li>
-    <li><a class="is-current"  href="index.html">rhizome</a></li>
-    <li><a  href="../clutter.html">clutter</a></li>
-    <li><a  href="../webroll.html">webroll</a></li>
-  </ul>
-  </nav>
-  <section class="nav-block" aria-label="status">
-    <p class="nav-meta">welcome to my digital garden <span class="emoji-vis">🧑🏽‍🌾</span>, please take a look around.</p>
-  </section>
-  <footer class="nav-footer">
-    <p class="nav-meta"><span class="emoji-vis">🍄‍🟫 </span>km. | html + css only<span class="emoji-vis">🛠️</span></p>
-  </footer>
+<a class="skip" href="#main">skip to content</a>
+<div class="desk">
+
+<div class="col">
+<details class="box" open>
+  <summary class="bar"><span class="t">km.garden</span><span class="fill"></span></summary>
+  <div class="body">
+    <pre class="sprout" aria-hidden="true">  \ | /
+   \|/
+ ___|___</pre>
+    <p class="note">notes / index / slow web</p>
+    <nav aria-label="sections">
+      <ul class="nav">
+        <li><a href="../index.html">welcome</a></li>
+        <li><a href="../weblog.html">weblog</a></li>
+        <li><a href="../projects.html">projects</a></li>
+        <li><a href="../rhizome/index.html" aria-current="page">rhizome</a></li>
+        <li><a href="../clutter.html">clutter</a></li>
+        <li><a href="../webroll.html">webroll</a></li>
+      </ul>
+    </nav>
+    <p class="note">welcome to my digital garden. take a look around.</p>
+    <p class="note reset"><a href="#close" data-reset>reset layout</a></p>
+    <p class="note">km. / html, css, one small script</p>
+  </div>
+</details>
+</div>
+
+<main class="col" id="main">
+<details class="box" open>
+  <summary class="bar"><span class="t">rhizome</span><span class="fill"></span></summary>
+  <div class="body">
+<p>59 notes, 20 tags. small notes linked by concept, not date. start anywhere.</p>
+  </div>
+</details>
+
+<details class="box" open>
+  <summary class="bar"><span class="t">all notes</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="slofi-slowtech.html"><span class="nm">{s}lofi / {s}low-tech</span></a>
+  <a class="file" href="404-commons.html"><span class="nm">404 commons</span></a>
+  <a class="file" href="adaptive-cycle.html"><span class="nm">adaptive cycle</span></a>
+  <a class="file" href="anarchive.html"><span class="nm">anarchive</span></a>
+  <a class="file" href="audiovis.html"><span class="nm">audiovis</span></a>
+  <a class="file" href="boom.html"><span class="nm">boom</span></a>
+  <a class="file" href="bpnichol.html"><span class="nm">bpNichol</span></a>
+  <a class="file" href="carrier-bag.html"><span class="nm">carrier-bag poetics</span></a>
+  <a class="file" href="commoning.html"><span class="nm">commoning</span></a>
+  <a class="file" href="comunalidad.html"><span class="nm">comunalidad</span></a>
+  <a class="file" href="conviviality.html"><span class="nm">conviviality</span></a>
+  <a class="file" href="deschooling.html"><span class="nm">deschooling</span></a>
+  <a class="file" href="digital-ecology.html"><span class="nm">digital ecology</span></a>
+  <a class="file" href="digital-garden.html"><span class="nm">digital garden</span></a>
+  <a class="file" href="haraway.html"><span class="nm">donna haraway</span></a>
+  <a class="file" href="massey.html"><span class="nm">doreen massey</span></a>
+  <a class="file" href="schumacher.html"><span class="nm">e.f. schumacher</span></a>
+  <a class="file" href="ecology.html"><span class="nm">ecology</span></a>
+  <a class="file" href="ecosophy.html"><span class="nm">ecosophy</span></a>
+  <a class="file" href="ecotonal-practice.html"><span class="nm">ecotonal practice</span></a>
+  <a class="file" href="glissant.html"><span class="nm">édouard glissant</span></a>
+  <a class="file" href="esteban-valdes.html"><span class="nm">esteban valdés</span></a>
+  <a class="file" href="felix-guattari.html"><span class="nm">felix guattari</span></a>
+  <a class="file" href="snyder.html"><span class="nm">gary snyder</span></a>
+  <a class="file" href="gertrude-stein.html"><span class="nm">gertrude stein</span></a>
+  <a class="file" href="anzaldua.html"><span class="nm">gloria anzaldúa</span></a>
+  <a class="file" href="gustavo-esteva.html"><span class="nm">gustavo esteva</span></a>
+  <a class="file" href="illich.html"><span class="nm">ivan illich</span></a>
+  <a class="file" href="jot-ecology.html"><span class="nm">jot ecology</span></a>
+  <a class="file" href="maintenance.html"><span class="nm">maintenance over innovation</span></a>
+  <a class="file" href="lugones.html"><span class="nm">maría lugones</span></a>
+  <a class="file" href="media-log.html"><span class="nm">media-log</span></a>
+  <a class="file" href="mutual-aid.html"><span class="nm">mutual aid</span></a>
+  <a class="file" href="mycorrhizal.html"><span class="nm">mycorrhizal networks</span></a>
+  <a class="file" href="nepantla.html"><span class="nm">nepantla</span></a>
+  <a class="file" href="plot-notes.html"><span class="nm">plot notes</span></a>
+  <a class="file" href="pluriverse.html"><span class="nm">pluriverse</span></a>
+  <a class="file" href="repair.html"><span class="nm">repair</span></a>
+  <a class="file" href="rhizome-note.html"><span class="nm">rhizome</span></a>
+  <a class="file" href="rssprint.html"><span class="nm">rssprint</span></a>
+  <a class="file" href="situated-knowledge.html"><span class="nm">situated knowledge</span></a>
+  <a class="file" href="soft-circuits.html"><span class="nm">soft circuits</span></a>
+  <a class="file" href="soft-stack-ecology.html"><span class="nm">soft stack ecology</span></a>
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+  <a class="file" href="sor-juana.html"><span class="nm">sor juana inés de la cruz</span></a>
+  <a class="file" href="special-fish.html"><span class="nm">special.fish</span></a>
+  <a class="file" href="succession-ecology.html"><span class="nm">succession ecology</span></a>
+  <a class="file" href="sufficiency.html"><span class="nm">sufficiency</span></a>
+  <a class="file" href="wynter.html"><span class="nm">sylvia wynter</span></a>
+  <a class="file" href="the-plot.html"><span class="nm">the plot</span></a>
+  <a class="file" href="tool-farming.html"><span class="nm">tool farming</span></a>
+  <a class="file" href="undercommons.html"><span class="nm">undercommons</span></a>
+  <a class="file" href="le-guin.html"><span class="nm">ursula k. le guin</span></a>
+  <a class="file" href="wayfaring.html"><span class="nm">wayfaring</span></a>
+  <a class="file" href="morris.html"><span class="nm">william morris</span></a>
+  <a class="file" href="zenops.html"><span class="nm">zenops</span></a>
+  <a class="file" href="zettelmind.html"><span class="nm">zettelmind</span></a>
+  <a class="file" href="zine-poetics.html"><span class="nm">zine as epistemology</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">aesthetics (10)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="slofi-slowtech.html"><span class="nm">{s}lofi / {s}low-tech</span></a>
+  <a class="file" href="bpnichol.html"><span class="nm">bpNichol</span></a>
+  <a class="file" href="glissant.html"><span class="nm">édouard glissant</span></a>
+  <a class="file" href="esteban-valdes.html"><span class="nm">esteban valdés</span></a>
+  <a class="file" href="gertrude-stein.html"><span class="nm">gertrude stein</span></a>
+  <a class="file" href="soft-circuits.html"><span class="nm">soft circuits</span></a>
+  <a class="file" href="sor-juana.html"><span class="nm">sor juana inés de la cruz</span></a>
+  <a class="file" href="wayfaring.html"><span class="nm">wayfaring</span></a>
+  <a class="file" href="morris.html"><span class="nm">william morris</span></a>
+  <a class="file" href="zine-poetics.html"><span class="nm">zine as epistemology</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">almanac (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">communication (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">decentralisation (2)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">digital-garden (3)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="digital-garden.html"><span class="nm">digital garden</span></a>
+  <a class="file" href="jot-ecology.html"><span class="nm">jot ecology</span></a>
+  <a class="file" href="rhizome-note.html"><span class="nm">rhizome</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">ecology (23)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="404-commons.html"><span class="nm">404 commons</span></a>
+  <a class="file" href="adaptive-cycle.html"><span class="nm">adaptive cycle</span></a>
+  <a class="file" href="anarchive.html"><span class="nm">anarchive</span></a>
+  <a class="file" href="commoning.html"><span class="nm">commoning</span></a>
+  <a class="file" href="comunalidad.html"><span class="nm">comunalidad</span></a>
+  <a class="file" href="digital-ecology.html"><span class="nm">digital ecology</span></a>
+  <a class="file" href="haraway.html"><span class="nm">donna haraway</span></a>
+  <a class="file" href="ecosophy.html"><span class="nm">ecosophy</span></a>
+  <a class="file" href="ecotonal-practice.html"><span class="nm">ecotonal practice</span></a>
+  <a class="file" href="snyder.html"><span class="nm">gary snyder</span></a>
+  <a class="file" href="anzaldua.html"><span class="nm">gloria anzaldúa</span></a>
+  <a class="file" href="gustavo-esteva.html"><span class="nm">gustavo esteva</span></a>
+  <a class="file" href="lugones.html"><span class="nm">maría lugones</span></a>
+  <a class="file" href="mutual-aid.html"><span class="nm">mutual aid</span></a>
+  <a class="file" href="mycorrhizal.html"><span class="nm">mycorrhizal networks</span></a>
+  <a class="file" href="nepantla.html"><span class="nm">nepantla</span></a>
+  <a class="file" href="situated-knowledge.html"><span class="nm">situated knowledge</span></a>
+  <a class="file" href="soft-stack-ecology.html"><span class="nm">soft stack ecology</span></a>
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+  <a class="file" href="special-fish.html"><span class="nm">special.fish</span></a>
+  <a class="file" href="succession-ecology.html"><span class="nm">succession ecology</span></a>
+  <a class="file" href="wayfaring.html"><span class="nm">wayfaring</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">ecosophy (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="ecology.html"><span class="nm">ecology</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">lineage (21)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="bpnichol.html"><span class="nm">bpNichol</span></a>
+  <a class="file" href="comunalidad.html"><span class="nm">comunalidad</span></a>
+  <a class="file" href="deschooling.html"><span class="nm">deschooling</span></a>
+  <a class="file" href="haraway.html"><span class="nm">donna haraway</span></a>
+  <a class="file" href="massey.html"><span class="nm">doreen massey</span></a>
+  <a class="file" href="schumacher.html"><span class="nm">e.f. schumacher</span></a>
+  <a class="file" href="glissant.html"><span class="nm">édouard glissant</span></a>
+  <a class="file" href="esteban-valdes.html"><span class="nm">esteban valdés</span></a>
+  <a class="file" href="felix-guattari.html"><span class="nm">felix guattari</span></a>
+  <a class="file" href="snyder.html"><span class="nm">gary snyder</span></a>
+  <a class="file" href="gertrude-stein.html"><span class="nm">gertrude stein</span></a>
+  <a class="file" href="anzaldua.html"><span class="nm">gloria anzaldúa</span></a>
+  <a class="file" href="gustavo-esteva.html"><span class="nm">gustavo esteva</span></a>
+  <a class="file" href="lugones.html"><span class="nm">maría lugones</span></a>
+  <a class="file" href="mutual-aid.html"><span class="nm">mutual aid</span></a>
+  <a class="file" href="pluriverse.html"><span class="nm">pluriverse</span></a>
+  <a class="file" href="sor-juana.html"><span class="nm">sor juana inés de la cruz</span></a>
+  <a class="file" href="wynter.html"><span class="nm">sylvia wynter</span></a>
+  <a class="file" href="undercommons.html"><span class="nm">undercommons</span></a>
+  <a class="file" href="le-guin.html"><span class="nm">ursula k. le guin</span></a>
+  <a class="file" href="morris.html"><span class="nm">william morris</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">low-tech (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">nvim (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="zettelmind.html"><span class="nm">zettelmind</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">ops (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="zenops.html"><span class="nm">zenops</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">philosophy (42)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="slofi-slowtech.html"><span class="nm">{s}lofi / {s}low-tech</span></a>
+  <a class="file" href="adaptive-cycle.html"><span class="nm">adaptive cycle</span></a>
+  <a class="file" href="bpnichol.html"><span class="nm">bpNichol</span></a>
+  <a class="file" href="carrier-bag.html"><span class="nm">carrier-bag poetics</span></a>
+  <a class="file" href="commoning.html"><span class="nm">commoning</span></a>
+  <a class="file" href="comunalidad.html"><span class="nm">comunalidad</span></a>
+  <a class="file" href="conviviality.html"><span class="nm">conviviality</span></a>
+  <a class="file" href="deschooling.html"><span class="nm">deschooling</span></a>
+  <a class="file" href="haraway.html"><span class="nm">donna haraway</span></a>
+  <a class="file" href="massey.html"><span class="nm">doreen massey</span></a>
+  <a class="file" href="schumacher.html"><span class="nm">e.f. schumacher</span></a>
+  <a class="file" href="ecotonal-practice.html"><span class="nm">ecotonal practice</span></a>
+  <a class="file" href="glissant.html"><span class="nm">édouard glissant</span></a>
+  <a class="file" href="esteban-valdes.html"><span class="nm">esteban valdés</span></a>
+  <a class="file" href="snyder.html"><span class="nm">gary snyder</span></a>
+  <a class="file" href="gertrude-stein.html"><span class="nm">gertrude stein</span></a>
+  <a class="file" href="anzaldua.html"><span class="nm">gloria anzaldúa</span></a>
+  <a class="file" href="gustavo-esteva.html"><span class="nm">gustavo esteva</span></a>
+  <a class="file" href="illich.html"><span class="nm">ivan illich</span></a>
+  <a class="file" href="jot-ecology.html"><span class="nm">jot ecology</span></a>
+  <a class="file" href="maintenance.html"><span class="nm">maintenance over innovation</span></a>
+  <a class="file" href="lugones.html"><span class="nm">maría lugones</span></a>
+  <a class="file" href="mutual-aid.html"><span class="nm">mutual aid</span></a>
+  <a class="file" href="nepantla.html"><span class="nm">nepantla</span></a>
+  <a class="file" href="plot-notes.html"><span class="nm">plot notes</span></a>
+  <a class="file" href="pluriverse.html"><span class="nm">pluriverse</span></a>
+  <a class="file" href="repair.html"><span class="nm">repair</span></a>
+  <a class="file" href="situated-knowledge.html"><span class="nm">situated knowledge</span></a>
+  <a class="file" href="soft-circuits.html"><span class="nm">soft circuits</span></a>
+  <a class="file" href="soft-stack-ecology.html"><span class="nm">soft stack ecology</span></a>
+  <a class="file" href="sor-juana.html"><span class="nm">sor juana inés de la cruz</span></a>
+  <a class="file" href="succession-ecology.html"><span class="nm">succession ecology</span></a>
+  <a class="file" href="sufficiency.html"><span class="nm">sufficiency</span></a>
+  <a class="file" href="wynter.html"><span class="nm">sylvia wynter</span></a>
+  <a class="file" href="the-plot.html"><span class="nm">the plot</span></a>
+  <a class="file" href="tool-farming.html"><span class="nm">tool farming</span></a>
+  <a class="file" href="undercommons.html"><span class="nm">undercommons</span></a>
+  <a class="file" href="le-guin.html"><span class="nm">ursula k. le guin</span></a>
+  <a class="file" href="wayfaring.html"><span class="nm">wayfaring</span></a>
+  <a class="file" href="morris.html"><span class="nm">william morris</span></a>
+  <a class="file" href="zenops.html"><span class="nm">zenops</span></a>
+  <a class="file" href="zine-poetics.html"><span class="nm">zine as epistemology</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">rhizome (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="rhizome-note.html"><span class="nm">rhizome</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">slow-web (2)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">social-media (1)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">solar (2)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">solarpunk (2)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">sse (25)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="slofi-slowtech.html"><span class="nm">{s}lofi / {s}low-tech</span></a>
+  <a class="file" href="404-commons.html"><span class="nm">404 commons</span></a>
+  <a class="file" href="adaptive-cycle.html"><span class="nm">adaptive cycle</span></a>
+  <a class="file" href="anarchive.html"><span class="nm">anarchive</span></a>
+  <a class="file" href="audiovis.html"><span class="nm">audiovis</span></a>
+  <a class="file" href="boom.html"><span class="nm">boom</span></a>
+  <a class="file" href="carrier-bag.html"><span class="nm">carrier-bag poetics</span></a>
+  <a class="file" href="conviviality.html"><span class="nm">conviviality</span></a>
+  <a class="file" href="digital-garden.html"><span class="nm">digital garden</span></a>
+  <a class="file" href="ecotonal-practice.html"><span class="nm">ecotonal practice</span></a>
+  <a class="file" href="maintenance.html"><span class="nm">maintenance over innovation</span></a>
+  <a class="file" href="media-log.html"><span class="nm">media-log</span></a>
+  <a class="file" href="mycorrhizal.html"><span class="nm">mycorrhizal networks</span></a>
+  <a class="file" href="repair.html"><span class="nm">repair</span></a>
+  <a class="file" href="rssprint.html"><span class="nm">rssprint</span></a>
+  <a class="file" href="soft-circuits.html"><span class="nm">soft circuits</span></a>
+  <a class="file" href="soft-stack-ecology.html"><span class="nm">soft stack ecology</span></a>
+  <a class="file" href="solarpunk-web.html"><span class="nm">solarpunk web</span></a>
+  <a class="file" href="solarsocial.html"><span class="nm">solarsocial</span></a>
+  <a class="file" href="succession-ecology.html"><span class="nm">succession ecology</span></a>
+  <a class="file" href="sufficiency.html"><span class="nm">sufficiency</span></a>
+  <a class="file" href="the-plot.html"><span class="nm">the plot</span></a>
+  <a class="file" href="tool-farming.html"><span class="nm">tool farming</span></a>
+  <a class="file" href="zenops.html"><span class="nm">zenops</span></a>
+  <a class="file" href="zine-poetics.html"><span class="nm">zine as epistemology</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">tools (24)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="slofi-slowtech.html"><span class="nm">{s}lofi / {s}low-tech</span></a>
+  <a class="file" href="404-commons.html"><span class="nm">404 commons</span></a>
+  <a class="file" href="anarchive.html"><span class="nm">anarchive</span></a>
+  <a class="file" href="audiovis.html"><span class="nm">audiovis</span></a>
+  <a class="file" href="boom.html"><span class="nm">boom</span></a>
+  <a class="file" href="carrier-bag.html"><span class="nm">carrier-bag poetics</span></a>
+  <a class="file" href="conviviality.html"><span class="nm">conviviality</span></a>
+  <a class="file" href="digital-garden.html"><span class="nm">digital garden</span></a>
+  <a class="file" href="schumacher.html"><span class="nm">e.f. schumacher</span></a>
+  <a class="file" href="illich.html"><span class="nm">ivan illich</span></a>
+  <a class="file" href="maintenance.html"><span class="nm">maintenance over innovation</span></a>
+  <a class="file" href="media-log.html"><span class="nm">media-log</span></a>
+  <a class="file" href="mycorrhizal.html"><span class="nm">mycorrhizal networks</span></a>
+  <a class="file" href="repair.html"><span class="nm">repair</span></a>
+  <a class="file" href="rhizome-note.html"><span class="nm">rhizome</span></a>
+  <a class="file" href="rssprint.html"><span class="nm">rssprint</span></a>
+  <a class="file" href="soft-circuits.html"><span class="nm">soft circuits</span></a>
+  <a class="file" href="soft-stack-ecology.html"><span class="nm">soft stack ecology</span></a>
+  <a class="file" href="special-fish.html"><span class="nm">special.fish</span></a>
+  <a class="file" href="sufficiency.html"><span class="nm">sufficiency</span></a>
+  <a class="file" href="the-plot.html"><span class="nm">the plot</span></a>
+  <a class="file" href="tool-farming.html"><span class="nm">tool farming</span></a>
+  <a class="file" href="zenops.html"><span class="nm">zenops</span></a>
+  <a class="file" href="zettelmind.html"><span class="nm">zettelmind</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">zettelkasten (4)</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="files">
+  <a class="file" href="jot-ecology.html"><span class="nm">jot ecology</span></a>
+  <a class="file" href="plot-notes.html"><span class="nm">plot notes</span></a>
+  <a class="file" href="rhizome-note.html"><span class="nm">rhizome</span></a>
+  <a class="file" href="zettelmind.html"><span class="nm">zettelmind</span></a>
+</div>
+  </div>
+</details>
+</main>
+
+<aside class="col" aria-label="context">
+<details class="box" open>
+  <summary class="bar"><span class="t">tags</span><span class="fill"></span></summary>
+  <div class="body">
+<div class="tags">
+  <a class="tag" href="tags/aesthetics.html">aesthetics<span class="n">10</span></a>
+  <a class="tag" href="tags/almanac.html">almanac<span class="n">1</span></a>
+  <a class="tag" href="tags/communication.html">communication<span class="n">1</span></a>
+  <a class="tag" href="tags/decentralisation.html">decentralisation<span class="n">2</span></a>
+  <a class="tag" href="tags/digital-garden.html">digital-garden<span class="n">3</span></a>
+  <a class="tag" href="tags/ecology.html">ecology<span class="n">23</span></a>
+  <a class="tag" href="tags/ecosophy.html">ecosophy<span class="n">1</span></a>
+  <a class="tag" href="tags/lineage.html">lineage<span class="n">21</span></a>
+  <a class="tag" href="tags/low-tech.html">low-tech<span class="n">1</span></a>
+  <a class="tag" href="tags/nvim.html">nvim<span class="n">1</span></a>
+  <a class="tag" href="tags/ops.html">ops<span class="n">1</span></a>
+  <a class="tag" href="tags/philosophy.html">philosophy<span class="n">42</span></a>
+  <a class="tag" href="tags/rhizome.html">rhizome<span class="n">1</span></a>
+  <a class="tag" href="tags/slow-web.html">slow-web<span class="n">2</span></a>
+  <a class="tag" href="tags/social-media.html">social-media<span class="n">1</span></a>
+  <a class="tag" href="tags/solar.html">solar<span class="n">2</span></a>
+  <a class="tag" href="tags/solarpunk.html">solarpunk<span class="n">2</span></a>
+  <a class="tag" href="tags/sse.html">sse<span class="n">25</span></a>
+  <a class="tag" href="tags/tools.html">tools<span class="n">24</span></a>
+  <a class="tag" href="tags/zettelkasten.html">zettelkasten<span class="n">4</span></a>
+</div>
+  </div>
+</details>
+
+<details class="box">
+  <summary class="bar"><span class="t">about rhizome</span><span class="fill"></span></summary>
+  <div class="body">
+<p>a zettelkasten. small, atomic notes linked by concept, not chronology. it spreads adventitiously and every which way.</p>
+  </div>
+</details>
 </aside>
-    <main id="pane-a" class="pane panel" aria-label="center content">
-      <header class="pane-head">
-        <h2 class="pane-title">rhizome</h2>
-        <p class="pane-sub">48 notes · 20 tags</p>
-      </header>
-      <div class="prose">
-        
-        <details class="folder">
-          <summary>aesthetics <span class="tag-count">8</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="bpnichol.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">bpNichol</span>
-            </a>
-            <a class="file-item" href="esteban-valdes.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">esteban valdés</span>
-            </a>
-            <a class="file-item" href="gertrude-stein.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gertrude stein</span>
-            </a>
-            <a class="file-item" href="morris.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">william morris</span>
-            </a>
-            <a class="file-item" href="slofi-slowtech.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">{s}lofi / {s}low-tech</span>
-            </a>
-            <a class="file-item" href="soft-circuits.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft circuits</span>
-            </a>
-            <a class="file-item" href="sor-juana.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sor juana inés de la cruz</span>
-            </a>
-            <a class="file-item" href="zine-poetics.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zine as epistemology</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>almanac <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>communication <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>decentralisation <span class="tag-count">2</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>digital-garden <span class="tag-count">3</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="digital-garden.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">digital garden</span>
-            </a>
-            <a class="file-item" href="jot-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">jot ecology</span>
-            </a>
-            <a class="file-item" href="rhizome-note.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">rhizome</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>ecology <span class="tag-count">18</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="404-commons.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">404 commons</span>
-            </a>
-            <a class="file-item" href="anarchive.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">anarchive</span>
-            </a>
-            <a class="file-item" href="anzaldua.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gloria anzaldúa</span>
-            </a>
-            <a class="file-item" href="digital-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">digital ecology</span>
-            </a>
-            <a class="file-item" href="ecosophy.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ecosophy</span>
-            </a>
-            <a class="file-item" href="ecotonal-practice.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ecotonal practice</span>
-            </a>
-            <a class="file-item" href="gustavo-esteva.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gustavo esteva</span>
-            </a>
-            <a class="file-item" href="haraway.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">donna haraway</span>
-            </a>
-            <a class="file-item" href="lugones.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">maría lugones</span>
-            </a>
-            <a class="file-item" href="mycorrhizal.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">mycorrhizal networks</span>
-            </a>
-            <a class="file-item" href="nepantla.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">nepantla</span>
-            </a>
-            <a class="file-item" href="situated-knowledge.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">situated knowledge</span>
-            </a>
-            <a class="file-item" href="snyder.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gary snyder</span>
-            </a>
-            <a class="file-item" href="soft-stack-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft stack ecology</span>
-            </a>
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-            <a class="file-item" href="special-fish.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">special.fish</span>
-            </a>
-            <a class="file-item" href="succession-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">succession ecology</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>ecosophy <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ecology</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>lineage <span class="tag-count">14</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="anzaldua.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gloria anzaldúa</span>
-            </a>
-            <a class="file-item" href="bpnichol.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">bpNichol</span>
-            </a>
-            <a class="file-item" href="esteban-valdes.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">esteban valdés</span>
-            </a>
-            <a class="file-item" href="felix-guattari.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">felix guattari</span>
-            </a>
-            <a class="file-item" href="gertrude-stein.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gertrude stein</span>
-            </a>
-            <a class="file-item" href="gustavo-esteva.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gustavo esteva</span>
-            </a>
-            <a class="file-item" href="haraway.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">donna haraway</span>
-            </a>
-            <a class="file-item" href="le-guin.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ursula k. le guin</span>
-            </a>
-            <a class="file-item" href="lugones.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">maría lugones</span>
-            </a>
-            <a class="file-item" href="morris.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">william morris</span>
-            </a>
-            <a class="file-item" href="schumacher.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">e.f. schumacher</span>
-            </a>
-            <a class="file-item" href="snyder.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gary snyder</span>
-            </a>
-            <a class="file-item" href="sor-juana.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sor juana inés de la cruz</span>
-            </a>
-            <a class="file-item" href="wynter.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sylvia wynter</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>low-tech <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>nvim <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="zettelmind.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zettelmind</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>ops <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="zenops.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zenops</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>philosophy <span class="tag-count">31</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="anzaldua.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gloria anzaldúa</span>
-            </a>
-            <a class="file-item" href="bpnichol.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">bpNichol</span>
-            </a>
-            <a class="file-item" href="carrier-bag.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">carrier-bag poetics</span>
-            </a>
-            <a class="file-item" href="conviviality.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">conviviality</span>
-            </a>
-            <a class="file-item" href="ecotonal-practice.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ecotonal practice</span>
-            </a>
-            <a class="file-item" href="esteban-valdes.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">esteban valdés</span>
-            </a>
-            <a class="file-item" href="gertrude-stein.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gertrude stein</span>
-            </a>
-            <a class="file-item" href="gustavo-esteva.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gustavo esteva</span>
-            </a>
-            <a class="file-item" href="haraway.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">donna haraway</span>
-            </a>
-            <a class="file-item" href="illich.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ivan illich</span>
-            </a>
-            <a class="file-item" href="jot-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">jot ecology</span>
-            </a>
-            <a class="file-item" href="le-guin.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ursula k. le guin</span>
-            </a>
-            <a class="file-item" href="lugones.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">maría lugones</span>
-            </a>
-            <a class="file-item" href="maintenance.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">maintenance over innovation</span>
-            </a>
-            <a class="file-item" href="morris.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">william morris</span>
-            </a>
-            <a class="file-item" href="nepantla.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">nepantla</span>
-            </a>
-            <a class="file-item" href="plot-notes.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">plot notes</span>
-            </a>
-            <a class="file-item" href="schumacher.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">e.f. schumacher</span>
-            </a>
-            <a class="file-item" href="situated-knowledge.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">situated knowledge</span>
-            </a>
-            <a class="file-item" href="slofi-slowtech.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">{s}lofi / {s}low-tech</span>
-            </a>
-            <a class="file-item" href="snyder.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">gary snyder</span>
-            </a>
-            <a class="file-item" href="soft-circuits.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft circuits</span>
-            </a>
-            <a class="file-item" href="soft-stack-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft stack ecology</span>
-            </a>
-            <a class="file-item" href="sor-juana.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sor juana inés de la cruz</span>
-            </a>
-            <a class="file-item" href="succession-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">succession ecology</span>
-            </a>
-            <a class="file-item" href="sufficiency.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sufficiency</span>
-            </a>
-            <a class="file-item" href="the-plot.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">the plot</span>
-            </a>
-            <a class="file-item" href="tool-farming.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">tool farming</span>
-            </a>
-            <a class="file-item" href="wynter.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sylvia wynter</span>
-            </a>
-            <a class="file-item" href="zenops.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zenops</span>
-            </a>
-            <a class="file-item" href="zine-poetics.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zine as epistemology</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>rhizome <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="rhizome-note.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">rhizome</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>slow-web <span class="tag-count">2</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>social-media <span class="tag-count">1</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>solar <span class="tag-count">2</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>solarpunk <span class="tag-count">2</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>sse <span class="tag-count">23</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="404-commons.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">404 commons</span>
-            </a>
-            <a class="file-item" href="anarchive.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">anarchive</span>
-            </a>
-            <a class="file-item" href="audiovis.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">audiovis</span>
-            </a>
-            <a class="file-item" href="boom.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">boom</span>
-            </a>
-            <a class="file-item" href="carrier-bag.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">carrier-bag poetics</span>
-            </a>
-            <a class="file-item" href="conviviality.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">conviviality</span>
-            </a>
-            <a class="file-item" href="digital-garden.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">digital garden</span>
-            </a>
-            <a class="file-item" href="ecotonal-practice.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ecotonal practice</span>
-            </a>
-            <a class="file-item" href="maintenance.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">maintenance over innovation</span>
-            </a>
-            <a class="file-item" href="media-log.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">media-log</span>
-            </a>
-            <a class="file-item" href="mycorrhizal.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">mycorrhizal networks</span>
-            </a>
-            <a class="file-item" href="rssprint.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">rssprint</span>
-            </a>
-            <a class="file-item" href="slofi-slowtech.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">{s}lofi / {s}low-tech</span>
-            </a>
-            <a class="file-item" href="soft-circuits.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft circuits</span>
-            </a>
-            <a class="file-item" href="soft-stack-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft stack ecology</span>
-            </a>
-            <a class="file-item" href="solarpunk-web.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarpunk web</span>
-            </a>
-            <a class="file-item" href="solarsocial.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">solarsocial</span>
-            </a>
-            <a class="file-item" href="succession-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">succession ecology</span>
-            </a>
-            <a class="file-item" href="sufficiency.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sufficiency</span>
-            </a>
-            <a class="file-item" href="the-plot.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">the plot</span>
-            </a>
-            <a class="file-item" href="tool-farming.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">tool farming</span>
-            </a>
-            <a class="file-item" href="zenops.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zenops</span>
-            </a>
-            <a class="file-item" href="zine-poetics.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zine as epistemology</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>tools <span class="tag-count">23</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="404-commons.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">404 commons</span>
-            </a>
-            <a class="file-item" href="anarchive.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">anarchive</span>
-            </a>
-            <a class="file-item" href="audiovis.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">audiovis</span>
-            </a>
-            <a class="file-item" href="boom.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">boom</span>
-            </a>
-            <a class="file-item" href="carrier-bag.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">carrier-bag poetics</span>
-            </a>
-            <a class="file-item" href="conviviality.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">conviviality</span>
-            </a>
-            <a class="file-item" href="digital-garden.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">digital garden</span>
-            </a>
-            <a class="file-item" href="illich.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">ivan illich</span>
-            </a>
-            <a class="file-item" href="maintenance.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">maintenance over innovation</span>
-            </a>
-            <a class="file-item" href="media-log.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">media-log</span>
-            </a>
-            <a class="file-item" href="mycorrhizal.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">mycorrhizal networks</span>
-            </a>
-            <a class="file-item" href="rhizome-note.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">rhizome</span>
-            </a>
-            <a class="file-item" href="rssprint.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">rssprint</span>
-            </a>
-            <a class="file-item" href="schumacher.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">e.f. schumacher</span>
-            </a>
-            <a class="file-item" href="slofi-slowtech.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">{s}lofi / {s}low-tech</span>
-            </a>
-            <a class="file-item" href="soft-circuits.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft circuits</span>
-            </a>
-            <a class="file-item" href="soft-stack-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">soft stack ecology</span>
-            </a>
-            <a class="file-item" href="special-fish.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">special.fish</span>
-            </a>
-            <a class="file-item" href="sufficiency.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">sufficiency</span>
-            </a>
-            <a class="file-item" href="the-plot.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">the plot</span>
-            </a>
-            <a class="file-item" href="tool-farming.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">tool farming</span>
-            </a>
-            <a class="file-item" href="zenops.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zenops</span>
-            </a>
-            <a class="file-item" href="zettelmind.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zettelmind</span>
-            </a>
-          </div>
-        </details>
-        
-        <details class="folder">
-          <summary>zettelkasten <span class="tag-count">4</span></summary>
-          <div class="file-list">
-            
-            <a class="file-item" href="jot-ecology.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">jot ecology</span>
-            </a>
-            <a class="file-item" href="plot-notes.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">plot notes</span>
-            </a>
-            <a class="file-item" href="rhizome-note.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">rhizome</span>
-            </a>
-            <a class="file-item" href="zettelmind.html">
-              <span class="file-icon">⟐</span>
-              <span class="file-name">zettelmind</span>
-            </a>
-          </div>
-        </details>
-      </div>
-    </main>
-    <aside class="pane panel secondary" aria-label="right content">
-  <header class="pane-head">
-    <h2 class="pane-title">rhizome</h2>
-    <p class="pane-sub">tags • connections</p>
-  </header>
-  <div class="prose">
-    <details open>
-      <summary>tags</summary>
-      <div class="tag-cloud">
-    <a class="tag-chip" href="tags/aesthetics.html">aesthetics <span class="tag-count">8</span></a>
-    <a class="tag-chip" href="tags/almanac.html">almanac <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/communication.html">communication <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/decentralisation.html">decentralisation <span class="tag-count">2</span></a>
-    <a class="tag-chip" href="tags/digital-garden.html">digital-garden <span class="tag-count">3</span></a>
-    <a class="tag-chip" href="tags/ecology.html">ecology <span class="tag-count">18</span></a>
-    <a class="tag-chip" href="tags/ecosophy.html">ecosophy <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/lineage.html">lineage <span class="tag-count">14</span></a>
-    <a class="tag-chip" href="tags/low-tech.html">low-tech <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/nvim.html">nvim <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/ops.html">ops <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/philosophy.html">philosophy <span class="tag-count">31</span></a>
-    <a class="tag-chip" href="tags/rhizome.html">rhizome <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/slow-web.html">slow-web <span class="tag-count">2</span></a>
-    <a class="tag-chip" href="tags/social-media.html">social-media <span class="tag-count">1</span></a>
-    <a class="tag-chip" href="tags/solar.html">solar <span class="tag-count">2</span></a>
-    <a class="tag-chip" href="tags/solarpunk.html">solarpunk <span class="tag-count">2</span></a>
-    <a class="tag-chip" href="tags/sse.html">sse <span class="tag-count">23</span></a>
-    <a class="tag-chip" href="tags/tools.html">tools <span class="tag-count">23</span></a>
-    <a class="tag-chip" href="tags/zettelkasten.html">zettelkasten <span class="tag-count">4</span></a>
-  </div>
-    </details>
-    <details>
-      <summary>about rhizome</summary>
-      <p class="small">a zettelkasten: small, atomic notes linked by concept not chronology tending to spread adventitiously and every-which-way.</p>
-    </details>
-  </div>
-</aside>
-  </div>
+
+</div>
 </body>
 </html>

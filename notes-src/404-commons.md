@@ -3,13 +3,13 @@ id: 404-commons
 title: 404 commons
 date: 2026-03-18
 tags: [tools, sse, ecology]
-links: [soft-stack-ecology, mycorrhizal, carrier-bag, digital-garden]
+links: [soft-stack-ecology, mycorrhizal, carrier-bag, digital-garden, commoning]
 ---
 
-a minimalist bbs-inspired web architecture and quiet alternative to feeds and timelines. a grove is a local index of linked html pages called seeds. each seed is a standalone html file with no backend, no algorithm, and no timeline.
+a bbs-inspired web structure. a quiet alternative to feeds and timelines. a grove is a local index of linked html pages called seeds. each seed is a standalone html file. no backend, no algorithm, no timeline.
 
-concepts: commons (philosophy and network), grove (index), seed (single html page), and sprout (act of publishing). seeds are submitted by email. random seed navigation via js and a seeds.json file.
+terms: commons (the philosophy and the network), grove (the index), seed (one html page), sprout (publishing a seed). seeds are submitted by email. random seed navigation uses js and a seeds.json file.
 
-404 commons is a small architectural expression of le guin's political imagination: no algorithm, no hierarchy, no feed. a grove of html pages linked by care.
+the structure follows [[le-guin]]'s political imagination at small scale: no hierarchy, no feed, no ranking. pages link to each other by hand.
 
 live at <a href="https://404commons.com" target="_blank" rel="noopener">404commons.com</a> · source at <a href="https://github.com/robotamerica/404commons" target="_blank" rel="noopener">github.com/robotamerica/404commons</a>

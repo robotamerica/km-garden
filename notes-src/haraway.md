@@ -6,10 +6,10 @@ tags: [philosophy, lineage, ecology]
 links: [situated-knowledge, ecotonal-practice, soft-stack-ecology]
 ---
 
-feminist theorist, biologist, and philosopher of science. her situated knowledges argues that all knowledge is embodied, positioned, and partial. claiming otherwise is the god trick, the false promise of an objective view from nowhere.
+feminist theorist, biologist, philosopher of science. situated knowledges: all knowledge is embodied, positioned and partial. the claim to an objective view from nowhere is the god trick.
 
-staying with the trouble: learning to live and work well with what i have, in the conditions i actually inhabit, not the conditions i wish i had. build for the actual machine, the actual workflow, and the actual hands.
+staying with the trouble: work with what i have, in the conditions i actually live in. build for the actual machine, workflow and hands.
 
-[[situated-knowledge]] is the direct inheritance from haraway. i take partiality as a strength, not a limitation. my tools are made for where i am, by who i am.
+[[situated-knowledge]] comes directly from haraway. i treat partiality as a strength. my tools are made for where i am, by who i am.
 
-<a href="https://en.wikipedia.org/wiki/Donna_Haraway" target="_blank" rel="noopener">donna haraway — wikipedia</a>
+<a href="https://en.wikipedia.org/wiki/Donna_Haraway" target="_blank" rel="noopener">donna haraway, wikipedia</a>

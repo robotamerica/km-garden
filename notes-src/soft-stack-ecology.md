@@ -6,10 +6,10 @@ tags: [sse, philosophy, tools, ecology]
 links: [zenops, tool-farming, soft-circuits, slofi-slowtech]
 ---
 
-sse is the master framework i work within, treating my digital and physical infrastructure as living ecology, something to tend rather than optimize. my systems breathe, fail slowly, get composted, and regrown.
+sse is the framework i work within. it treats my digital and physical infrastructure as an ecology to tend instead of optimize. systems fail slowly, get composted and get regrown.
 
-the name is deliberate. *soft* resists hardness, brittleness, and the ideology of scale. *stack* acknowledges that my tools are layered and interdependent. *ecology* insists that the whole system, including me as the person maintaining it, has to be considered, and not just the individual component.
+the name: *soft* rejects hardness, brittleness and scale as an ideology. *stack* admits my tools are layered and interdependent. *ecology* means the whole system counts, including me as the person maintaining it.
 
-sse sits at the center of my map because everything else routes through it. [[zenops]] is its operational expression, [[tool-farming]] is its production philosophy, [[soft-circuits]] is its craft practice, and the keystones are its philosophical refinements.
+everything else routes through sse. [[zenops]] is the operations side. [[tool-farming]] is the production philosophy. [[soft-circuits]] is the craft practice. the keystone concepts refine it.
 
-in practice: [[boom]] has a history file i can read in a text editor. [[rssprint]] has no dependencies to rot. [[audiovis]] is a shell script i can open and understand in five minutes. these are sse artifacts.
+in practice: [[boom]] has a history file i can read in a text editor. [[rssprint]] has no dependencies to rot. [[audiovis]] is a shell script i can understand in five minutes.
