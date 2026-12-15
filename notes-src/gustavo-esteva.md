@@ -10,8 +10,8 @@ mexican public intellectual, grassroots activist, co-founder of the universidad 
 
 his idea of radical hospitality treats the commons as a space of welcome organised around care and reciprocity, not transaction. this extends [[conviviality]] into the social. a convivial tool makes you more capable. a convivial community makes everyone more capable without extracting from anyone.
 
-at unitierra he practised grassroots pedagogy that treats learning as a commons: no curriculum, no credential, no hierarchy of knowledge. people teach what they know and learn what they need. the institution holds the space. see [[deschooling]].
+at unitierra he practised grassroots pedagogy that treats learning as a commons: no curriculum, no credential, no hierarchy of knowledge. people teach what they know and learn what they need. the institution provides the space. see [[deschooling]].
 
-he works in oaxaca, where i live. [[soft-stack-ecology]] and unitierra share ground. related: [[comunalidad]], [[pluriverse]].
+he works in oaxaca, where i live. [[soft-stack-ecology]] and unitierra share concerns: autonomy, convivial tools and learning outside institutions. related: [[comunalidad]], [[pluriverse]].
 
 <a href="https://unitierra.org.mx" target="_blank" rel="noopener">universidad de la tierra oaxaca</a>

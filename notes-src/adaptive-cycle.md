@@ -10,4 +10,4 @@ c.s. holling's adaptive cycle describes four phases in ecological and social sys
 
 it refines [[succession-ecology]]. a climax system is stable but also brittle, and accumulated connections make it harder to change. release is a normal part of the cycle, not a failure. the useful question is whether the system can reorganise well afterward.
 
-for tools this supports composting: let a tool end, keep what is useful (data, notes, parts) and start small. [[maintenance]] delays release but cannot prevent it forever. [[zenops]] aims at a long conservation phase with a planned end.
+for tools this means planning an end: when a tool is retired, keep what is useful (data, notes, parts) and start the next one small. [[maintenance]] delays release but cannot prevent it forever. [[zenops]] aims at a long conservation phase with a planned end.

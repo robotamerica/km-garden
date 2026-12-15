@@ -10,6 +10,6 @@ american modernist writer and poet. her continuous present is a compositional me
 
 a zettelkasten is a continuous present. notes do not age out or build into an argument. they stay available, lateral, without conclusion. [[rhizome-note]] has no beginning or end, only entry points.
 
-her salon worked as a commons: a table where ideas arrive from anywhere and no one voice owns the room. this connects to [[carrier-bag]] poetics. hold things, do not resolve them.
+her salon worked as a commons: people brought ideas from anywhere and no one voice controlled the room. this connects to [[carrier-bag]] poetics: collect things without resolving them.
 
 <a href="https://www.poetryfoundation.org/poets/gertrude-stein" target="_blank" rel="noopener">gertrude stein, poetry foundation</a>

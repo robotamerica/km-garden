@@ -10,4 +10,4 @@ stefano harney and fred moten, the undercommons: fugitive planning and black stu
 
 study, in their use, is what people do with each other: talking, working, learning, wandering together. it has no outcome to report. fugitivity is moving and organising outside the terms the institution sets.
 
-it sits next to [[the-plot]] and [[wynter]]: a tended space outside the dominant system of value. it also sits next to [[deschooling]]. a garden with no analytics, no feed and no metrics is a small version of this. [[commoning]] is the practice.
+it sits next to [[the-plot]] and [[wynter]]: a maintained space outside the dominant system of value. it also sits next to [[deschooling]]. a garden with no analytics, no feed and no metrics is a small instance of this. [[commoning]] is the practice.

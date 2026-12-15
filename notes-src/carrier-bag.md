@@ -6,8 +6,8 @@ tags: [philosophy, sse, tools]
 links: [soft-stack-ecology, digital-garden, tool-farming, zine-poetics]
 ---
 
-ursula k. le guin's carrier bag theory of fiction proposes that the first human technology was the bag (gathering, holding, carrying) and not the spear (hunting, extracting, striking). i read my practice through this.
+ursula k. le guin's carrier bag theory of fiction proposes that the first human technology was the container (gathering, holding, carrying) and not the spear (hunting, extracting, striking). i read my practice through this.
 
-[[digital-garden]], [[anarchive]], [[media-log]] and [[rssprint]] are carrier bags. gathering and holding come before arguing and persuading.
+[[digital-garden]], [[anarchive]], [[media-log]] and [[rssprint]] are carrier bag tools. gathering and holding come before arguing and persuading.
 
-a carrier bag has no climax. it fills, it is useful while it fills, and it can be put down and picked up again.
+in this model a collection has no climax or resolution. it is useful while it is being filled and can be set aside and resumed.

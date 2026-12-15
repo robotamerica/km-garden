@@ -6,7 +6,7 @@ tags: [sse, philosophy, tools]
 links: [soft-stack-ecology, zenops, illich, the-plot]
 ---
 
-i make tools the way a farmer grows crops: attention to the whole cycle, not just the harvest. does this tool need to exist? what does it consume? what happens when it is no longer needed? can it be composted, repurposed, forked or dropped without damage?
+i make tools with attention to their whole life cycle, not just the build. does this tool need to exist? what does it consume? what happens when it is no longer needed? can it be reused, forked or dropped without damage?
 
 tools are not products. a product has a market, a roadmap and a growth metric. my tools have a user, often just me, and a job. when the job changes the tool changes or retires. nothing obliges me to scale it.
 

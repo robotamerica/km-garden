@@ -146,7 +146,7 @@ ${list.map((n) => `  <li><a href="${prefix}${n.id}.html">${esc(n.title)}</a></li
 function side(prefix) {
   return [
     box('tags', tagCloud(prefix), true),
-    box('about rhizome', '<p>a zettelkasten. small, atomic notes linked by concept, not chronology. it spreads adventitiously and every which way.</p>', false),
+    box('about rhizome', '<p>a zettelkasten. short notes, each on one concept, linked by concept instead of date.</p>', false),
   ].join('\n\n');
 }
 

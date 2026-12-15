@@ -6,8 +6,8 @@ tags: [tools, ecology]
 links: [mycorrhizal, digital-garden]
 ---
 
-a quiet social network for creative people. profiles are single scrollable pages: tools, interests, now, links. no feed, no algorithm, no engagement metric.
+a social network for creative people. profiles are single scrollable pages: tools, interests, now, links. no feed, no algorithm, no engagement metric.
 
-special.fish works like a [[mycorrhizal]] community. you find people by browsing, not by recommendation. it is the opposite of a timeline.
+special.fish has the decentralised structure described in [[mycorrhizal]]. you find people by browsing, not by recommendation. there is no timeline.
 
 <a href="https://special.fish/leaf" target="_blank" rel="noopener">special.fish/leaf</a>

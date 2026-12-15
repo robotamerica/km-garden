@@ -6,8 +6,8 @@ tags: [ecology, sse, tools]
 links: [soft-stack-ecology, ecotonal-practice, rhizome-note, mutual-aid]
 ---
 
-underground networks of exchange between trees and fungi. nutrients and signals pass between nodes with no central coordinator, no hierarchy and no schedule.
+underground networks of fungal threads that connect the roots of plants and trees. nutrients and chemical signals pass between plants through them. no single node coordinates the network.
 
-[[404-commons]] has the same structure: groves and seeds, no center. [[special-fish]] works this way too. people find each other without an algorithm. distributed publishing (seeds, feeds, gardens) is mycorrhizal in the same sense. see also [[mutual-aid]].
+the term is used here for a decentralised structure. [[404-commons]] has no central node (groves and seeds, no centre). [[special-fish]] has no recommendation algorithm, so people find each other by browsing. distributed publishing (seeds, feeds, gardens) shares this property. see also [[mutual-aid]].
 
-the [[rhizome-note]] section of km.garden applies it directly: notes spread laterally, linked by concept, with no required entry point.
+the [[rhizome-note]] section of km.garden applies the same property: notes link laterally by concept and have no required entry point.
