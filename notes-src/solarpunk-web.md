@@ -11,7 +11,7 @@ a loose set of practices, projects and ideas for making the internet slower, sma
 anchors:
 
 - <a href="https://solar.lowtechmagazine.com" target="_blank" rel="noopener">solar low-tech magazine</a>: solar-powered server, dithered images, design as constraint. the standard example of solar web practice.
-- <a href="https://spalmanac.surge.sh" target="_blank" rel="noopener">solarpunk almanac</a>: my curated list laid out as an almanac. no tracking, json-backed static site.
+- <a href="https://robotamerica.github.io/spalmanac/" target="_blank" rel="noopener">solarpunk almanac</a>: my curated list laid out as an almanac, under a sky that follows the real sun and moon of oaxaca. no tracking, json-backed static site.
 - <a href="https://solarprotocol.net" target="_blank" rel="noopener">solar protocol</a>: a network built around energy and human-centred design.
 
 design as an ecological decision. low-tech magazine dithers its images to cut page weight, and its background colour reflects the current battery level, so environmental conditions are visible in the interface.
